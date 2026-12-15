@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "bamboofarm",
+	"version": "${version}",
+	"name": "Bamboo Farm",
+	"description": "Client-side helper: walks over an area and plants bamboo. Use /set a, /set b, /plant start, /plant stop.",
+	"authors": [],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.example.bamboofarm.BambooFarmClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
