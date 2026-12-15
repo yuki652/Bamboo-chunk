@@ -1,9 +1,11 @@
 pluginManagement {
 	repositories {
-		maven { name = 'Fabric'; url = 'https://maven.fabricmc.net/' }
-		mavenCentral()
+		maven {
+			name = 'Fabric'
+			url = 'https://maven.fabricmc.net/'
+		}
 		gradlePluginPortal()
 	}
 }
 
-rootProject.name = 'bamboofarm'
+rootProject.name = 'auto-bamboo-fabric'
